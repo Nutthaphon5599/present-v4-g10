@@ -1,0 +1,11 @@
+STEEL STRUCTURE PRESENTATION V4
+
+วิธีเปิดบน Mac:
+1. ดาวน์โหลดไฟล์ steel-presentation-v4.zip ให้เสร็จสมบูรณ์
+2. ตรวจสอบขนาดไฟล์ก่อนแตกไฟล์
+3. ดับเบิลคลิก ZIP ด้วย Archive Utility ของ macOS
+4. เปิดโฟลเดอร์ steel-presentation-v4
+5. ดับเบิลคลิก index.html
+
+หากส่งผ่าน WhatsApp ควรส่งเป็น Document และรอให้ดาวน์โหลดครบ 100% ก่อนเปิด
+ห้ามเปลี่ยนนามสกุลไฟล์หรือเปิดระหว่างที่ยังดาวน์โหลดไม่เสร็จ
